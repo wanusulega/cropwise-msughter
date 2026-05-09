@@ -21,18 +21,42 @@
 
         <form method="POST" class="form ajax-form" data-redirect="true">
             <div class="field">
-                <input type="text" name="full_name" placeholder=" " required>
+                <input type="text" name="full_name" placeholder=" " required autocomplete="name">
                 <label>Full Name</label>
             </div>
 
             <div class="field">
-                <input type="email" name="email" placeholder=" " required>
+                <input type="email" name="email" placeholder=" " required autocomplete="email">
                 <label>Email Address</label>
             </div>
 
-            <div class="field">
-                <input type="password" name="password" minlength="6" placeholder=" " required>
+            <div class="field password-field">
+                <input
+                    type="password"
+                    name="password"
+                    id="signupPassword"
+                    placeholder=" "
+                    required
+                    minlength="6"
+                    autocomplete="new-password"
+                >
                 <label>Password</label>
+                <button type="button" class="password-toggle" data-target="signupPassword">Show</button>
+            </div>
+
+            <div class="field password-field">
+                <input
+                    type="password"
+                    name="confirm_password"
+                    id="signupConfirmPassword"
+                    placeholder=" "
+                    required
+                    minlength="6"
+                    autocomplete="new-password"
+                >
+                <label>Confirm Password</label>
+                <button type="button" class="password-toggle" data-target="signupConfirmPassword">Show</button>
+                <small id="passwordMatchText" class="password-match-text"></small>
             </div>
 
             <div class="field select-field">

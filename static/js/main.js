@@ -672,3 +672,50 @@ function setupSplashScreen() {
         }, 500);
     }, minimumDisplayTime);
 }
+document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll(".password-toggle").forEach(function (button) {
+        button.addEventListener("click", function () {
+            const targetId = button.getAttribute("data-target");
+            const input = document.getElementById(targetId);
+
+            if (!input) return;
+
+            const showing = input.type === "text";
+            input.type = showing ? "password" : "text";
+            button.textContent = showing ? "Show" : "Hide";
+        });
+    });
+
+    const password = document.getElementById("signupPassword");
+    const confirmPassword = document.getElementById("signupConfirmPassword");
+    const matchText = document.getElementById("passwordMatchText");
+
+    function updatePasswordMatchState() {
+        if (!password || !confirmPassword || !matchText) return;
+
+        password.classList.remove("password-ok", "password-bad");
+        confirmPassword.classList.remove("password-ok", "password-bad");
+
+        if (!confirmPassword.value) {
+            matchText.textContent = "";
+            matchText.className = "password-match-text";
+            return;
+        }
+
+        if (password.value === confirmPassword.value) {
+            matchText.textContent = "Passwords match";
+            matchText.className = "password-match-text ok";
+            password.classList.add("password-ok");
+            confirmPassword.classList.add("password-ok");
+        } else {
+            matchText.textContent = "Passwords do not match";
+            matchText.className = "password-match-text bad";
+            confirmPassword.classList.add("password-bad");
+        }
+    }
+
+    if (password && confirmPassword) {
+        password.addEventListener("input", updatePasswordMatchState);
+        confirmPassword.addEventListener("input", updatePasswordMatchState);
+    }
+});

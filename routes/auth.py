@@ -1,7 +1,9 @@
 from flask import Blueprint, render_template, request, redirect, url_for, flash, jsonify
 from flask_login import login_user, logout_user, login_required, current_user
+
 from models import db
 from models.user import User
+
 
 auth_bp = Blueprint("auth", __name__)
 
@@ -23,6 +25,7 @@ def login():
             message = "Email and password are required."
             if is_ajax():
                 return jsonify({"ok": False, "message": message}), 422
+
             flash(message, "error")
             return render_template("login.html")
 
@@ -59,6 +62,7 @@ def signup():
         full_name = request.form.get("full_name", "").strip()
         email = request.form.get("email", "").strip().lower()
         password = request.form.get("password", "")
+        confirm_password = request.form.get("confirm_password", "")
         lga = request.form.get("lga", "").strip()
         soil_type = request.form.get("soil_type", "").strip().lower()
 
@@ -68,14 +72,18 @@ def signup():
         def fail(message, status=422):
             if is_ajax():
                 return jsonify({"ok": False, "message": message}), status
+
             flash(message, "error")
             return render_template("signup.html")
 
-        if not full_name or not email or not password or not lga or not soil_type:
+        if not full_name or not email or not password or not confirm_password or not lga or not soil_type:
             return fail("All fields are required.")
 
         if len(password) < 6:
             return fail("Password must be at least 6 characters.")
+
+        if password != confirm_password:
+            return fail("Passwords do not match.")
 
         if lga not in allowed_lgas:
             return fail("Please select a supported Lagos LGA.")
