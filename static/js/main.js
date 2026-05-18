@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", () => {
     setupSPARouter();
     setupSidebar();
     setupUserDropdown();
-    setupCropWiseBot();
+    setupAgriGuideBot();
     setupCommunityChat();
     setupSplashScreen();
     setupPublicNav();
@@ -139,7 +139,7 @@ function setupSPARouter() {
 async function navigate(url, push = true) {
     startLoader();
     setupUserDropdown();
-    setupCropWiseBot();
+    setupAgriGuideBot();
     setupCommunityChat();
     setupPublicNav();
     setupThemeToggle();
@@ -311,7 +311,7 @@ function setupLgaDetection() {
                     lgaSelect.value = matched.name;
                     lgaDetectStatus.textContent = `Detected approximate LGA: ${matched.name}. You can change it if this is not correct.`;
                 } else {
-                    lgaDetectStatus.textContent = "CropWise could not match your location to Ikorodu, Epe, or Badagry. Please select manually.";
+                lgaDetectStatus.textContent = "AgriGuide Lagos could not match your location to Ikorodu, Epe, or Badagry. Please select manually.";
                 }
 
                 detectLgaBtn.disabled = false;
@@ -541,8 +541,8 @@ function setupCommunityChat() {
     }
 }
 
-/* ================= CROPWISE BOT ================= */
-function setupCropWiseBot() {
+/* ================= AGRI GUIDE BOT ================= */
+function setupAgriGuideBot() {
     const botFab = document.getElementById("botFab");
     const botPanel = document.getElementById("botPanel");
     const botCloseBtn = document.getElementById("botCloseBtn");

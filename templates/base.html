@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>{{ title or "CropWise — by Msughter Sulega" }}</title>
+    <title>{{ title or "AgriGuide Lagos — by Msughter Sulega" }}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="{{ request.url }}">
@@ -11,7 +11,7 @@
     {
       "@context": "https://schema.org",
       "@type": "WebApplication",
-      "name": "CropWise",
+       "name": "AgriGuide",
       "url": "{{ request.url_root }}",
       "description": "Smart Crop Advisory & Farm Management Platform for smallholder farmers in Lagos State, Nigeria.",
       "applicationCategory": "EducationalApplication",
@@ -22,13 +22,13 @@
     <meta name="description"       content="Smart Crop Advisory & Farm Management Platform for smallholder farmers in Lagos State, Nigeria.">
     <meta name="author"            content="Msughter Sulega">
     <meta name="creator"           content="Msughter Sulega">
-    <meta name="application-name"  content="CropWise">
-    <meta name="keywords"          content="CropWise, smart farming, crop advisory, Lagos agriculture, Msughter Sulega">
+     <meta name="application-name"  content="AgriGuide">
+     <meta name="keywords"          content="AgriGuide, smart farming, crop advisory, Lagos agriculture, Msughter Sulega">
 
     <meta property="og:type"        content="website">
-    <meta property="og:title"       content="CropWise — by Msughter Sulega">
+     <meta property="og:title"       content="AgriGuide Lagos — by Msughter Sulega">
     <meta property="og:description" content="Smart Crop Advisory & Farm Management Platform">
-    <meta property="og:site_name"   content="CropWise">
+     <meta property="og:site_name"   content="AgriGuide">
     <meta property="og:locale"      content="en_NG">
 
     <meta name="twitter:card"        content="summary">
@@ -38,7 +38,7 @@
     <meta name="theme-color"                        content="#2D6A4F">
     <meta name="mobile-web-app-capable"             content="yes">
     <meta name="apple-mobile-web-app-capable"       content="yes">
-    <meta name="apple-mobile-web-app-title"         content="CropWise">
+     <meta name="apple-mobile-web-app-title"         content="AgriGuide">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
     <link rel="manifest"       href="{{ url_for('static', filename='manifest.json') }}">
@@ -65,10 +65,10 @@
 <div id="appSplash" class="app-splash">
     <div class="splash-card">
         <div class="splash-logo">
-            <img src="{{ url_for('static', filename='icons/cropwise-icon.svg') }}" alt="CropWise">
+             <img src="{{ url_for('static', filename='icons/cropwise-icon.svg') }}" alt="AgriGuide">
         </div>
         <div class="splash-copy">
-            <h1>CropWise</h1>
+             <h1>AgriGuide Lagos</h1>
             <p>Smart Agricultural Advisory</p>
             <span>Developed by Msughter Sulega</span>
         </div>
@@ -90,7 +90,7 @@
                 <img src="{{ url_for('static', filename='icons/cropwise-icon.svg') }}"
                      alt="CW" width="20" height="20">
             </span>
-            <span class="brand-text">CropWise</span>
+             <span class="brand-text">AgriGuide Lagos</span>
         </a>
         <button class="pin-toggle" id="pinSidebarBtn" type="button" title="Pin sidebar">📌</button>
     </div>
@@ -172,7 +172,7 @@
                      alt="CW" width="22" height="22">
             </a>
             <div>
-                <strong>CropWise</strong>
+                 <strong>AgriGuide Lagos</strong>
                 <small>Built by Msughter Sulega</small>
             </div>
         </div>
@@ -241,7 +241,7 @@
             <img src="{{ url_for('static', filename='icons/cropwise-icon.svg') }}"
                  alt="CW" width="20" height="20">
         </span>
-        CropWise
+         AgriGuide Lagos
     </a>
 
     <div style="display:flex;align-items:center;gap:8px;margin-left:auto;">
@@ -291,11 +291,11 @@
         <div class="footer-inner">
             <div class="footer-brand">
                 <div class="footer-logo">
-                    <img src="{{ url_for('static', filename='icons/cropwise-icon.svg') }}"
+                     <img src="{{ url_for('static', filename='icons/cropwise-icon.svg') }}"
                          alt="CropWise" width="32" height="32">
                 </div>
                 <div class="footer-brand-copy">
-                    <h3>CropWise</h3>
+                     <h3>AgriGuide Lagos</h3>
                     <p>Smart Crop Advisory &amp; Farm Management System for smallholder farmers in Lagos State, Nigeria.</p>
                     <p class="footer-credit">
                         Designed &amp; Developed by <strong>Msughter Sulega</strong><br>
@@ -335,7 +335,7 @@
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; {{ current_year or 2026 }} CropWise. Built by <strong>Msughter Sulega</strong>.</p>
+             <p>&copy; {{ current_year or 2026 }} AgriGuide Lagos. Built by <strong>Msughter Sulega</strong>.</p>
             <p>Smart Crop Advisory &amp; Farm Management Platform.</p>
         </div>
     </footer>
@@ -350,7 +350,7 @@
     <section class="bot-panel" id="botPanel">
         <div class="bot-head">
             <div>
-                <strong>CropWise Assistant</strong>
+                 <strong>AgriGuide Lagos Assistant</strong>
                 <span>Ask about crops, soil, water &amp; harvest.</span>
             </div>
             <button type="button" id="botCloseBtn">×</button>
@@ -362,7 +362,7 @@
         </div>
         <form class="bot-form" id="botForm">
             <input type="text" name="message" id="botInput" maxlength="500"
-                   placeholder="Ask CropWise…" autocomplete="off">
+                    placeholder="Ask AgriGuide Lagos…" autocomplete="off">
             <button type="submit">Send</button>
         </form>
     </section>
