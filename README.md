@@ -1,10 +1,10 @@
-﻿# CropWise
+# AgriGuide Lagos
 
-CropWise is a smart agricultural advisory platform developed by **Msughter Sulega** to help Lagos farmers choose suitable crops based on soil type, season, and location.
+AgriGuide Lagos is a smart agricultural advisory platform developed by **Msughter Sulega** to help Lagos farmers choose suitable crops based on soil type, season, and location.
 
 ## Project Description
 
-CropWise helps smallholder farmers make better farming decisions by recommending crops for the current planting season. The system uses crop data, soil type, water requirements, expected yield, and location-based logic to suggest suitable crops.
+AgriGuide Lagos helps smallholder farmers make better farming decisions by recommending crops for the current planting season. The system uses crop data, soil type, water requirements, expected yield, and location-based logic to suggest suitable crops.
 
 ## Features
 
@@ -35,5 +35,5 @@ Computer Science Student | ML & IoT Enthusiast
 
 ## Version
 
-CropWise v1.0  
+AgriGuide Lagos v1.0  
 Academic Prototype
